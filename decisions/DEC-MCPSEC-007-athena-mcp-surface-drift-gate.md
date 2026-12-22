@@ -152,15 +152,15 @@ a reviewer needs to look at the change.
 
 ## evidence
 
-- `scripts/validate_athena_mcp_surface.py` — the gate script.
-- `schemas/mcp-surface-diff.schema.json` — diff-report schema.
-- `tests/test_validate_athena_mcp_surface.py` — match, drift, missing-
+- `scripts/validate_athena_mcp_surface.py`: the gate script.
+- `schemas/mcp-surface-diff.schema.json`: diff-report schema.
+- `tests/test_validate_athena_mcp_surface.py`: match, drift, missing-
   snapshot, malformed-snapshot, real-snapshot, and report-schema
   conformance tests.
 - `../athena-site/decisions/DEC-CDCP-012-athena-mcp-server-exposes-portfolio-model.md`
-  — the upstream DEC that commits the MCP server.
+  (the upstream DEC that commits the MCP server).
 - `../athena-site/apps/mcp-server/src/schemas/tool-surface.json` and
-  `../athena-site/apps/mcp-server/tool-surface.snapshot.json` — the
+  `../athena-site/apps/mcp-server/tool-surface.snapshot.json`: the
   schema and the source-of-truth snapshot the gate reads.
 
 ## requirement coverage

@@ -16,9 +16,9 @@ loop.
 
 mcp-security-lab does the read deterministically. Point it at a Claude Desktop
 config, a `servers` list, or a flat list of entries. It scores each server 0 to
-100, flags the surfaces that earn the score — local command execution, broad
+100, flags the surfaces that earn the score (local command execution, broad
 filesystem roots, remote transports with no auth metadata, sensitive tool
-keywords, prompt- and tool-injection language — and, if you hand it a policy,
+keywords, prompt- and tool-injection language), and, if you hand it a policy,
 stamps each server allow, deny, or human-approval-required. No runtime, no
 network. It reads what the config already says and tells you what you'd have
 agreed to.
@@ -62,7 +62,7 @@ line under it says why.
 an interactive page that mirrors `python -m mcp_security_lab show`: the config
 risk review table, summary metrics, and the highest-risk server with its
 injection phrases and policy verdict. it reads the committed
-`reports/example.json` directly — no network, no secrets.
+`reports/example.json` directly, no network, no secrets.
 
 run locally:
 
@@ -89,7 +89,7 @@ branch `main`, main file `streamlit_app.py`.
 - Read-only resource servers, which score lower when they avoid command
   execution and unauthenticated remote access.
 - Optional YAML policy verdicts per server and declared tool.
-- Drift between an approved baseline report and the current one — new findings,
+- Drift between an approved baseline report and the current one: new findings,
   changed tool decisions, freshly introduced high/critical risk, a new `deny`.
 
 It stops where review stops. Runtime behavior, supply-chain risk inside the
@@ -162,7 +162,7 @@ python -m mcp_security_lab diff --baseline reports/baseline.json --current repor
 This is the trust check at the front of the agent. The control plane it runs
 under, and where the cross-repo schemas live, is
 [athena-site](https://github.com/AthenaTheOwl/athena-site/blob/main/ops/control-plane.md)
-— the charter names six artifact types (specs, decisions, dreams, ledgers,
+where the charter names six artifact types (specs, decisions, dreams, ledgers,
 schemas, policies) and gates each. Local copies of those artifacts sit here:
 
 - `specs/0001-mcp-security-lab/` names the R-MCPSEC-* requirements.
