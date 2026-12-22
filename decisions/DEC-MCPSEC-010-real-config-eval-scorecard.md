@@ -168,12 +168,12 @@ config files, which carry no tool text.
 
 ## evidence
 
-- `mcp_security_lab/eval.py` — the deterministic scoring harness.
-- `scripts/generate_eval_scorecard.py` — regenerates the committed scorecard.
-- `eval/manifest.json`, `eval/labels.json` — provenance and ground truth.
-- `reports/eval-scorecard.json`, `reports/eval-scorecard.md` — the scorecard.
-- `tests/test_eval_scorecard.py` — pins the numbers; fails on drift.
-- `decisions/DEC-MCPSEC-002-policy-corpus-over-llm-judge.md` — the prior
+- `mcp_security_lab/eval.py`: the deterministic scoring harness.
+- `scripts/generate_eval_scorecard.py`: regenerates the committed scorecard.
+- `eval/manifest.json`, `eval/labels.json`: provenance and ground truth.
+- `reports/eval-scorecard.json`, `reports/eval-scorecard.md`: the scorecard.
+- `tests/test_eval_scorecard.py`: pins the numbers; fails on drift.
+- `decisions/DEC-MCPSEC-002-policy-corpus-over-llm-judge.md`: the prior
   determinism-over-judge decision this one is consistent with.
 
 ## requirement coverage

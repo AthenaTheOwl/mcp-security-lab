@@ -162,15 +162,15 @@ server lands, it gets its own `<ID_UPPER>_REPO` /
 
 ## evidence
 
-- `scripts/validate_mcp_surface.py` — the parameterized gate.
-- `scripts/validate_athena_mcp_surface.py` — the back-compat alias.
-- `config/mcp_server_registry.yaml` — the registry of gated servers.
-- `schemas/mcp-surface-diff.schema.json` — diff-report schema (unchanged from DEC-MCPSEC-007).
-- `tests/test_validate_mcp_surface_registry.py` — registry parsing,
+- `scripts/validate_mcp_surface.py`: the parameterized gate.
+- `scripts/validate_athena_mcp_surface.py`: the back-compat alias.
+- `config/mcp_server_registry.yaml`: the registry of gated servers.
+- `schemas/mcp-surface-diff.schema.json`: diff-report schema (unchanged from DEC-MCPSEC-007).
+- `tests/test_validate_mcp_surface_registry.py`: registry parsing,
   multi-server gate, disabled-server skip, exit-code aggregation.
-- `tests/test_validate_athena_mcp_surface.py` — single-server CLI
+- `tests/test_validate_athena_mcp_surface.py`: single-server CLI
   contract regression coverage.
-- `decisions/DEC-MCPSEC-007-athena-mcp-surface-drift-gate.md` — the
+- `decisions/DEC-MCPSEC-007-athena-mcp-surface-drift-gate.md`: the
   amended prior DEC.
 
 ## requirement coverage
@@ -191,5 +191,5 @@ Revert this DEC's commits: drop
 `tests/test_validate_mcp_surface_registry.py`, restore the prior
 contents of `scripts/validate_athena_mcp_surface.py` and the CI step
 that called it. DEC-MCPSEC-007's single-server gate continues to
-work because nothing about that path has been deleted — the alias
+work because nothing about that path has been deleted. The alias
 preserves the old CLI shape end-to-end.
